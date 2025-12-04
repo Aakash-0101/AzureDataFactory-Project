@@ -1,0 +1,9 @@
+{
+	"name": "RealEstateDataFactoryIntern",
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "0ef10974-728d-422d-86fe-6c67d06328ed",
+		"tenantId": "cbd57ebc-a874-4319-a200-a6acb2c415ad"
+	}
+}
